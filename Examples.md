@@ -132,7 +132,7 @@ animate_Lorenz(iteration_data,x_star,y_star,Y_hat,N,dt,nh,ns,n_x,n_y);
 ```
 
 <div align="center">
-<img src="https://github.com/ESCL-at-UTD/Spline-MHE/blob/main/Spline-MHE/Examples/Lorenz/Support_Functions/Lorenz_multipleParamID_media/figure_2.png" width="100%">
+<img src="https://github.com/ESCL-at-UTD/Spline-MHE/blob/main/Spline-MHE/docs/Lorenz_animation.gif" width="80%">
 </div>
 
 </details>
@@ -291,7 +291,7 @@ animate_VanderPol(iteration_data,x_star,y_star,Y_hat,N,dt,nh,ns,n_x,n_y);
 ```
 
 <div align="center">
-<img src="https://github.com/ESCL-at-UTD/Spline-MHE/blob/main/Spline-MHE/Examples/Vander_Pol/Support_Functions/VanderPol_ParamID_media/figure_2.png" width="100%">
+<img src="https://github.com/ESCL-at-UTD/Spline-MHE/blob/main/Spline-MHE/docs/VanderPol_animation.gif" width="80%">
 </div>
 
 </details>
