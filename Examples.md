@@ -416,7 +416,7 @@ animate_Volterra(iteration_data,x_star,y_star,Y_hat,N,dt,nh,ns,n_x,n_y);
 ```
 
 <div align="center">
-<img src="https://github.com/ESCL-at-UTD/Spline-MHE/blob/main/Spline-MHE/Examples/Lotka_Volterra/Support_Functions/Volterra_multipleParamID_media/figure_2.png" width="100%">
+<img src="https://github.com/ESCL-at-UTD/Spline-MHE/blob/main/Spline-MHE/docs/Volterra_animation.gif" width="80%">
 </div>
 
 
