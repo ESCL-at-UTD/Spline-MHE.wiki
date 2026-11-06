@@ -1,4 +1,8 @@
 
+<details>
+  <summary><b>Lorenz System</b></summary>
+
+
 # Lorenz Multiple Parameter Identification
 
 The Lorenz system considered in this example is defined as,
@@ -112,3 +116,5 @@ animate_Lorenz(iteration_data,x_star,y_star,Y_hat,N,dt,nh,ns,n_x,n_y);
 <div align="center">
 <img src="https://github.com/ESCL-at-UTD/Spline-MHE/blob/main/Spline-MHE/Examples/Lorenz/Support_Functions/Lorenz_multipleParamID_media/figure_2.png" width="100%">
 </div>
+
+</details>
