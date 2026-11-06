@@ -1,4 +1,19 @@
 
+This page presents the example code of parameter identification and initial-state estimation for three simple nonlinear systems in the form,
+<div align="center">
+
+$$\dot{x}( t) =f( x( t) ,u(t),\theta ),$$
+
+$$y( t) =g( x( t) ,u(t),\theta ),$$
+
+</div>
+
+using `Spline-MHE` where:
+* $x(t)\in \mathbb{R}^{n_{x}}$ is the $n_{x}$ dimensional state vector,
+* $y(t)\in \mathbb{R}^{n_{y}}$ is the $n_{y}$ dimensional output vector, and
+* $\theta \in \mathbb{R}^{n_{\theta }}$ is the $n_{\theta}$ dimensional model parameter vector.
+
+
 <details>
   <summary><b>Lorenz System</b></summary>
 
